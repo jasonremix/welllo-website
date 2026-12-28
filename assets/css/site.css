@@ -134,7 +134,7 @@ a{color:inherit}button{font:inherit;color:inherit;cursor:pointer}
 .clip video{width:100%;aspect-ratio:16/9;object-fit:cover;background:#000;filter:grayscale(1);transition:filter .8s}
 .clip.is-on video{filter:none}
 .clip--tall video{aspect-ratio:9/16}
-.clip__play{position:absolute;inset:0;width:100%;border:0;background:none;display:grid;place-items:center;color:#fff}
+.clip__play{position:absolute;inset:0;width:100%;border:0;background:#000 50%/cover;filter:grayscale(1);display:grid;place-items:center;color:#fff}
 .clip__play span{display:grid;place-items:center;width:clamp(72px,8vw,108px);aspect-ratio:1;border-radius:50%;background:#fff;color:#000;box-shadow:0 0 0 2px #000;transition:transform .4s var(--ease)}
 .clip__play:hover span{transform:scale(1.1)}.clip__play svg{width:34%;margin-left:8%;fill:currentColor}
 .clip.is-on .clip__play{display:none}

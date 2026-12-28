@@ -92,7 +92,7 @@
   const vids = $$('.clip video');
   for (const v of vids) {
     const box = v.parentElement, name = v.getAttribute('aria-label').split(',')[0], b = document.createElement('button');
-    b.className = 'clip__play'; b.type = 'button'; b.setAttribute('aria-label', name + ' abspielen');
+    b.className = 'clip__play'; b.style.backgroundImage = `url(${v.poster})`; b.type = 'button'; b.setAttribute('aria-label', name + ' abspielen');
     b.innerHTML = '<span><svg viewBox="0 0 20 22" aria-hidden="true"><path d="M1 1l18 10L1 21z"/></svg></span>';
     v.controls = false; box.append(b);
     b.onclick = () => { v.controls = true; box.classList.add('is-on'); v.play().catch(() => {}); v.focus(); };
