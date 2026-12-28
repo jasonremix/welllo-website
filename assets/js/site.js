@@ -151,9 +151,11 @@
 
   /* ---- Countdown bis zum Release ---- */
   const cd = $('[data-count]'), clock = $('.clock'), goal = +new Date(cd.dataset.count), two = n => String(n).padStart(2, '0');
+  // Ab dem Release-Tag: jedes Element mit data-after bekommt seinen neuen Text und, falls angegeben, seinen neuen Link
+  const out = () => { $$('[data-after]').forEach(e => { e.textContent = e.dataset.after; if (e.dataset.afterHref) e.href = e.dataset.afterHref; e.removeAttribute('data-after'); }); };
   const tick = () => {
     const left = goal - Date.now(), n = $('.count__n'), u = $('.count__u');
-    if (left <= 0) { n.textContent = 'Jetzt'; n.classList.add('is-text'); u.textContent = 'überall'; clock.textContent = ''; return; }
+    if (left <= 0) { out(); n.textContent = 'Jetzt'; n.classList.add('is-text'); u.textContent = 'überall'; clock.textContent = ''; return; }
     const s = Math.floor(left / 1000), d = Math.floor(s / 86400), txt = String(d);
     if (n.textContent !== txt) { n.textContent = txt; u.textContent = (d === 1 ? 'Tag' : 'Tage') + ' bis zum 26.02.2027'; }
     clock.textContent = `${two(Math.floor(s / 3600) % 24)} : ${two(Math.floor(s / 60) % 60)} : ${two(s % 60)}`;
