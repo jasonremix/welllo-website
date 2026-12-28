@@ -15,7 +15,9 @@ Statische Seite ohne Build-Schritt, ohne Cookies und ohne fremde Server. `index.
 ## Vor dem Onlinegang
 
 1. Gelb markierte Angaben in `impressum.html` und `datenschutz.html` ausfüllen.
-2. In `index.html` bei `og:image` die volle Adresse eintragen (`https://…/assets/img/og.jpg`), sonst zeigen WhatsApp und Co. kein Vorschaubild.
+2. Bei einer eigenen Domain in `index.html` die Adresse `welllo.netlify.app` ersetzen (`og:image`, `og:url`, `canonical`).
+
+Online: https://welllo.netlify.app (Netlify-Projekt `welllo`)
 
 ## Ändern
 
