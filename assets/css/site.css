@@ -177,6 +177,7 @@ a{color:inherit}button{font:inherit;color:inherit;cursor:pointer}
 .count__n{display:block;font-size:clamp(200px,44vw,700px);letter-spacing:-.02em}.count__n.is-text{font-size:clamp(56px,15vw,240px)}
 .count__u{display:block;font:800 clamp(20px,2.6vw,40px)/1.2 Archivo,Arial,sans-serif;font-stretch:118%;margin-top:.3em}
 .clock{font-size:clamp(20px,2.4vw,34px);font-weight:600;font-variant-numeric:tabular-nums;margin-top:10px}
+.ep__acts{margin-top:26px}.ep__btn{background:#fff;color:#000;border:2px solid #000;box-shadow:0 0 0 2px #fff}.ep__btn:hover{background:#000;color:#fff}
 .tracks{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 28px;margin:34px auto 0;max-width:760px;font-size:20px;font-weight:600}
 .ep__video{display:block;position:relative;width:min(100%,720px);margin:56px auto 0;background:#fff;color:#000;text-decoration:none;font-weight:700;border:2px solid #000}
 .ep__video span{display:block;padding:16px 18px}.ep__video img{width:100%;transition:filter .3s}.ep__video:hover{background:#000;color:#fff}
@@ -227,3 +228,17 @@ a{color:inherit}button{font:inherit;color:inherit;cursor:pointer}
   html{scroll-behavior:auto}
   *,*::before,*::after{animation:none!important;transition:none!important}
 }
+
+/* Presse */
+.press main{max-width:none;margin:0;padding:0}
+.press__top{background:#050506;color:#fff;padding:32px var(--pad) clamp(40px,6vw,90px)}
+.press h1{font:600 clamp(84px,19vw,300px)/.95 var(--serif);text-transform:uppercase;margin:clamp(28px,5vw,70px) 0 0}
+.press h2{font:600 clamp(38px,4.6vw,72px)/1.02 var(--serif);margin:0 0 .4em}
+.press__sec{padding:clamp(48px,7vw,110px) var(--pad);display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:20px clamp(28px,5vw,90px)}
+.press__sec+.press__sec{padding-top:0}
+.press__sec p{max-width:62ch;margin:0 0 1em}
+.facts{display:grid;grid-template-columns:auto 1fr;gap:0 28px;margin:0;font-size:18px}
+.facts dt,.facts dd{margin:0;padding:12px 0;border-top:2px solid #0b0b0b}.facts dt{font-weight:750}
+.files{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:28px 20px;align-items:end}
+.files a{display:block;font-weight:700}.files img{width:100%;height:auto;margin-bottom:12px;border:2px solid #050506}.files span{display:block;font-weight:400;font-size:15px}
+@media(max-width:760px){.press__sec{grid-template-columns:minmax(0,1fr)}}
