@@ -162,8 +162,9 @@
   };
   tick(); setInterval(tick, 1000);
 
-  /* ---- Alles mit data-bis verschwindet ab diesem Zeitpunkt (Kalender-Knopf der Doku) ---- */
+  /* ---- Doku-Tag: data-bis verschwindet ab diesem Zeitpunkt, data-ab erscheint ---- */
   $$('[data-bis]').forEach(e => { e.hidden = Date.now() >= +new Date(e.dataset.bis); });
+  $$('[data-ab]').forEach(e => { e.hidden = Date.now() < +new Date(e.dataset.ab); });
 
   /* ---- Live-Karte: gerissene Papierkanten ---- */
   const edge = y0 => Array.from({ length: 61 }, (_, i) => [i / 60 * 100, y0 + 10 * Math.abs(Math.sin(i * 1.7) * .5 + Math.sin(i * 4.1) * .3 + Math.sin(i * .4) * .2)]);
