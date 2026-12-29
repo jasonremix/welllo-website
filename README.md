@@ -8,6 +8,7 @@ Statische Seite ohne Build-Schritt, ohne Cookies und ohne fremde Server. `index.
 
 - `index.html`: Startseite. Der Schriftzug SCHWARZWEISSKIND ist aus dem Banner vektorisiert.
 - `assets/css/site.css`, `assets/js/site.js`: Gestaltung und Animationen
+- `assets/js/story.js`: malt das Story-Bild aus „Welche Seite bist du?“ (`#seite`), mit den Tagen bis zum Datum in `data-count`
 - `assets/video/`: `teaser.mp4` (EP-Teaser im Start), `fluegel.mp4` (Ausschnitt daraus), sonst Ausschnitte der Lyric Videos
 - `assets/img/`: Banner-Hälften (`hero-*`), Cover, Vorschaubilder
 - `presse.html`, `assets/presse/`: Presse-Bereich mit Downloads
