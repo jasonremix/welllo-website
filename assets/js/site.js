@@ -162,6 +162,9 @@
   };
   tick(); setInterval(tick, 1000);
 
+  /* ---- Alles mit data-bis verschwindet ab diesem Zeitpunkt (Kalender-Knopf der Doku) ---- */
+  $$('[data-bis]').forEach(e => { e.hidden = Date.now() >= +new Date(e.dataset.bis); });
+
   /* ---- Live-Karte: gerissene Papierkanten ---- */
   const edge = y0 => Array.from({ length: 61 }, (_, i) => [i / 60 * 100, y0 + 10 * Math.abs(Math.sin(i * 1.7) * .5 + Math.sin(i * 4.1) * .3 + Math.sin(i * .4) * .2)]);
   $('.ticket').style.setProperty('--torn', `polygon(${[...edge(0).map(([x, y]) => `${x}% ${y.toFixed(1)}px`), ...edge(0).reverse().map(([x, y]) => `${x}% calc(100% - ${(y * 1.1).toFixed(1)}px)`)].join(',')})`);

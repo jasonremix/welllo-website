@@ -229,6 +229,17 @@ a{color:inherit}button{font:inherit;color:inherit;cursor:pointer}
   *,*::before,*::after{animation:none!important;transition:none!important}
 }
 
+/* Dokumentation */
+.doku{text-align:center}
+.doku__frame{--f:26px;position:relative;width:min(100%,900px);margin:clamp(24px,3vw,48px) auto 0;padding:clamp(40px,5vw,72px) 20px;display:grid;gap:18px;justify-items:center}
+.doku__frame::before{content:"";position:absolute;inset:0;pointer-events:none;--l:linear-gradient(#0a0a0a,#0a0a0a);background:var(--l) 0 0/var(--f) 3px,var(--l) 0 0/3px var(--f),var(--l) 100% 0/var(--f) 3px,var(--l) 100% 0/3px var(--f),var(--l) 0 100%/var(--f) 3px,var(--l) 0 100%/3px var(--f),var(--l) 100% 100%/var(--f) 3px,var(--l) 100% 100%/3px var(--f);background-repeat:no-repeat}
+.doku__by{font-weight:800;font-stretch:118%;font-size:clamp(17px,1.7vw,24px)}
+.doku__date{font:600 clamp(56px,min(18.5vw,40px + 9vw),220px)/.95 var(--serif)}
+.doku__what{font-size:clamp(18px,1.5vw,22px);max-width:34ch;text-wrap:balance}
+.doku__nord{margin:clamp(36px,4vw,60px) auto 0;width:min(100%,250px);background:#fff;border:2px solid #0a0a0a;padding-top:18px;font-weight:700}
+.doku__nord img{display:block;width:100%;height:auto}
+@media(prefers-reduced-motion:no-preference){.js .doku__frame::before{transition:inset 1.2s .2s var(--ease)}.js .doku:not(:has(.warp.in)) .doku__frame::before{inset:-30px}}
+
 /* Presse */
 .press main{max-width:none;margin:0;padding:0}
 .press__top{background:#050506;color:#fff;padding:32px var(--pad) clamp(40px,6vw,90px)}
