@@ -11,7 +11,7 @@ Statische Seite ohne Build-Schritt, ohne Cookies und ohne fremde Server. `index.
 - `assets/video/`: `teaser.mp4` (EP-Teaser im Start), `fluegel.mp4` (Ausschnitt daraus), sonst Ausschnitte der Lyric Videos
 - `assets/img/`: Banner-Hälften (`hero-*`), Cover, Vorschaubilder
 - `presse.html`, `assets/presse/`: Presse-Bereich mit Downloads
-- `schwarzweisskind.ics`: Kalender-Erinnerung an den Release
+- `schwarzweisskind.ics`, `dokumentation.ics`: Kalender-Erinnerungen an EP und Doku
 - `impressum.html`, `datenschutz.html`
 
 ## Online
