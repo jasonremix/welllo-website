@@ -230,7 +230,7 @@ a{color:inherit}button{font:inherit;color:inherit;cursor:pointer}
 }
 
 /* Dokumentation */
-.doku{text-align:center}
+.doku{text-align:center;overflow-x:clip}
 .doku__frame{--f:26px;position:relative;width:min(100%,900px);margin:clamp(24px,3vw,48px) auto 0;padding:clamp(40px,5vw,72px) 20px;display:grid;gap:18px;justify-items:center}
 .doku__frame::before{content:"";position:absolute;inset:0;pointer-events:none;--l:linear-gradient(#0a0a0a,#0a0a0a);background:var(--l) 0 0/var(--f) 3px,var(--l) 0 0/3px var(--f),var(--l) 100% 0/var(--f) 3px,var(--l) 100% 0/3px var(--f),var(--l) 0 100%/var(--f) 3px,var(--l) 0 100%/3px var(--f),var(--l) 100% 100%/var(--f) 3px,var(--l) 100% 100%/3px var(--f);background-repeat:no-repeat}
 .doku__by{font-weight:800;font-stretch:118%;font-size:clamp(17px,1.7vw,24px)}
