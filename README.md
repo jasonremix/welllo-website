@@ -14,11 +14,9 @@ Statische Seite ohne Build-Schritt, ohne Cookies und ohne fremde Server. `index.
 - `schwarzweisskind.ics`: Kalender-Erinnerung an den Release
 - `impressum.html`, `datenschutz.html`
 
-## Eigene Domain
+## Online
 
-In `index.html`, `presse.html`, `robots.txt`, `sitemap.xml` und `schwarzweisskind.ics` die Adresse `welllo.netlify.app` ersetzen.
-
-Online: https://welllo.netlify.app (Netlify-Projekt `welllo`)
+Online: https://welllo.de (Domain bei dogado, Netlify-Projekt `welllo`)
 
 ## Ändern
 
