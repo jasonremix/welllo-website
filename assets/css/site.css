@@ -237,6 +237,7 @@ html{overflow-x:clip}
 .doku__by{font-weight:800;font-stretch:118%;font-size:clamp(17px,1.7vw,24px)}
 .doku__date{font:600 clamp(56px,min(18.5vw,40px + 9vw),220px)/.95 var(--serif)}
 .doku__what{font-size:clamp(18px,1.5vw,22px);max-width:34ch;text-wrap:balance}
+.doku__what a{font-weight:700;text-underline-offset:4px}
 .doku__nord{margin:clamp(36px,4vw,60px) auto 0;width:min(100%,250px);background:#fff;border:2px solid #0a0a0a;padding-top:18px;font-weight:700}
 .doku__nord img{display:block;width:100%;height:auto}
 @media(prefers-reduced-motion:no-preference){.js .doku__frame::before{transition:inset 1.2s .2s var(--ease)}.js .doku:not(:has(.warp.in)) .doku__frame::before{inset:-30px}}
